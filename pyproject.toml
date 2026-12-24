@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "indic-rag-eval"
+version = "0.1.0"
+description = "Measures how RAG quality changes when people ask in Hindi, Gujarati or mixed Gujarati-English, with an MCP server and a Claude-based assistant."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["anthropic>=1.0", "mcp>=2.0", "numpy>=2.0", "pydantic>=2.0"]
+
+[project.optional-dependencies]
+dense = ["fastembed>=0.7"]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+indic-rag = "indic_rag_eval.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/indic_rag_eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

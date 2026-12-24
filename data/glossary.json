@@ -1,0 +1,572 @@
+{
+ "पौध": [
+  "plant"
+ ],
+ "છોડ": [
+  "plant"
+ ],
+ "पत्त": [
+  "leaves"
+ ],
+ "પાન": [
+  "leaves"
+ ],
+ "પાંદડ": [
+  "leaves"
+ ],
+ "भोजन": [
+  "food"
+ ],
+ "खान": [
+  "food"
+ ],
+ "ખોરાક": [
+  "food"
+ ],
+ "प्रकाश संश्लेषण": [
+  "photosynthesis"
+ ],
+ "પ્રકાશસંશ્લેષણ": [
+  "photosynthesis"
+ ],
+ "हरे": [
+  "green",
+  "chlorophyll"
+ ],
+ "हरी": [
+  "green",
+  "chlorophyll"
+ ],
+ "हरा": [
+  "green",
+  "chlorophyll"
+ ],
+ "લીલ": [
+  "green",
+  "chlorophyll"
+ ],
+ "बीज": [
+  "seed"
+ ],
+ "બીજ": [
+  "seed"
+ ],
+ "अंकुर": [
+  "germinate",
+  "sprout"
+ ],
+ "અંકુર": [
+  "germinate",
+  "sprout"
+ ],
+ "पानी": [
+  "water"
+ ],
+ "પાણી": [
+  "water"
+ ],
+ "उबल": [
+  "boils",
+  "boiling"
+ ],
+ "उबाल": [
+  "boils",
+  "boiling"
+ ],
+ "ઉકળ": [
+  "boils",
+  "boiling"
+ ],
+ "ઉકાળ": [
+  "boils",
+  "boiling"
+ ],
+ "तापमान": [
+  "temperature"
+ ],
+ "તાપમાન": [
+  "temperature"
+ ],
+ "भाप": [
+  "vapour",
+  "steam"
+ ],
+ "વરાળ": [
+  "vapour",
+  "steam"
+ ],
+ "वाष्पीकरण": [
+  "evaporation"
+ ],
+ "બાષ્પીભવન": [
+  "evaporation"
+ ],
+ "कपड़": [
+  "clothes",
+  "cloth"
+ ],
+ "કપડ": [
+  "clothes",
+  "cloth"
+ ],
+ "सूख": [
+  "dry"
+ ],
+ "સૂક": [
+  "dry"
+ ],
+ "સુક": [
+  "dry"
+ ],
+ "बर्फ": [
+  "ice"
+ ],
+ "બરફ": [
+  "ice"
+ ],
+ "तैर": [
+  "floats"
+ ],
+ "તર": [
+  "floats"
+ ],
+ "कीटाणु": [
+  "germs"
+ ],
+ "જંતુ": [
+  "germs"
+ ],
+ "बल्ब": [
+  "bulb"
+ ],
+ "બલ્બ": [
+  "bulb"
+ ],
+ "परिपथ": [
+  "circuit"
+ ],
+ "પરિપથ": [
+  "circuit"
+ ],
+ "बिजली": [
+  "electric",
+  "lightning",
+  "current"
+ ],
+ "વીજળી": [
+  "electric",
+  "lightning",
+  "current"
+ ],
+ "तार": [
+  "wire",
+  "wires"
+ ],
+ "વાયર": [
+  "wire",
+  "wires"
+ ],
+ "તાર": [
+  "wire",
+  "wires"
+ ],
+ "प्लास्टिक": [
+  "plastic"
+ ],
+ "પ્લાસ્ટિક": [
+  "plastic"
+ ],
+ "फ्यूज": [
+  "fuse"
+ ],
+ "ફ્યુઝ": [
+  "fuse"
+ ],
+ "पेड़": [
+  "tree",
+  "trees"
+ ],
+ "ઝાડ": [
+  "tree",
+  "trees"
+ ],
+ "વૃક્ષ": [
+  "tree",
+  "trees"
+ ],
+ "घर्षण": [
+  "friction"
+ ],
+ "ઘર્ષણ": [
+  "friction"
+ ],
+ "गुरुत्वाकर्षण": [
+  "gravity"
+ ],
+ "ગુરુત્વાકર્ષણ": [
+  "gravity"
+ ],
+ "पत्थर": [
+  "stone"
+ ],
+ "પથ્થર": [
+  "stone"
+ ],
+ "पंख": [
+  "feather"
+ ],
+ "પીંછ": [
+  "feather"
+ ],
+ "गति": [
+  "speed"
+ ],
+ "चाल": [
+  "speed"
+ ],
+ "ઝડપ": [
+  "speed"
+ ],
+ "दूरी": [
+  "distance"
+ ],
+ "અંતર": [
+  "distance"
+ ],
+ "दबाव": [
+  "pressure"
+ ],
+ "દબાણ": [
+  "pressure"
+ ],
+ "चाकू": [
+  "knife"
+ ],
+ "છરી": [
+  "knife"
+ ],
+ "ચપ્પ": [
+  "knife"
+ ],
+ "पाचन": [
+  "digestion"
+ ],
+ "પાચન": [
+  "digestion"
+ ],
+ "पेट": [
+  "stomach"
+ ],
+ "જઠર": [
+  "stomach"
+ ],
+ "दिल": [
+  "heart"
+ ],
+ "हृदय": [
+  "heart"
+ ],
+ "હૃદય": [
+  "heart"
+ ],
+ "खून": [
+  "blood"
+ ],
+ "रक्त": [
+  "blood"
+ ],
+ "લોહી": [
+  "blood"
+ ],
+ "आयरन": [
+  "iron"
+ ],
+ "लोह": [
+  "iron"
+ ],
+ "આયર્ન": [
+  "iron"
+ ],
+ "લોખંડ": [
+  "iron"
+ ],
+ "एनीमिया": [
+  "anaemia"
+ ],
+ "એનિમિયા": [
+  "anaemia"
+ ],
+ "मच्छर": [
+  "mosquito",
+  "mosquitoes"
+ ],
+ "મચ્છર": [
+  "mosquito",
+  "mosquitoes"
+ ],
+ "मलेरिया": [
+  "malaria"
+ ],
+ "મેલેરિયા": [
+  "malaria"
+ ],
+ "फसल": [
+  "crop",
+  "crops"
+ ],
+ "પાક": [
+  "crop",
+  "crops"
+ ],
+ "दाल": [
+  "pulses",
+  "lentils"
+ ],
+ "કઠોળ": [
+  "pulses",
+  "lentils"
+ ],
+ "गेहूं": [
+  "wheat"
+ ],
+ "गेहूँ": [
+  "wheat"
+ ],
+ "ઘઉં": [
+  "wheat"
+ ],
+ "खाद": [
+  "compost"
+ ],
+ "ખાતર": [
+  "compost"
+ ],
+ "सिंचाई": [
+  "irrigation"
+ ],
+ "સિંચાઈ": [
+  "irrigation"
+ ],
+ "टपक": [
+  "drip"
+ ],
+ "ટપક": [
+  "drip"
+ ],
+ "मिट्टी": [
+  "soil"
+ ],
+ "માટી": [
+  "soil"
+ ],
+ "જમીન": [
+  "soil"
+ ],
+ "कटाव": [
+  "erosion"
+ ],
+ "ધોવાણ": [
+  "erosion"
+ ],
+ "परछाई": [
+  "shadow",
+  "shadows"
+ ],
+ "छाया": [
+  "shadow",
+  "shadows"
+ ],
+ "પડછાય": [
+  "shadow",
+  "shadows"
+ ],
+ "सुबह": [
+  "morning"
+ ],
+ "સવાર": [
+  "morning"
+ ],
+ "इंद्रधनुष": [
+  "rainbow"
+ ],
+ "મેઘધનુષ": [
+  "rainbow"
+ ],
+ "बारिश": [
+  "rain",
+  "raindrops"
+ ],
+ "વરસાદ": [
+  "rain",
+  "raindrops"
+ ],
+ "दर्पण": [
+  "mirror"
+ ],
+ "शीश": [
+  "mirror"
+ ],
+ "અરીસ": [
+  "mirror"
+ ],
+ "पेंसिल": [
+  "pencil"
+ ],
+ "પેન્સિલ": [
+  "pencil"
+ ],
+ "अम्ल": [
+  "acid",
+  "acids"
+ ],
+ "એસિડ": [
+  "acid",
+  "acids"
+ ],
+ "क्षार": [
+  "base",
+  "bases"
+ ],
+ "બેઇઝ": [
+  "base",
+  "bases"
+ ],
+ "नींबू": [
+  "lemon"
+ ],
+ "લીંબુ": [
+  "lemon"
+ ],
+ "साबुन": [
+  "soap"
+ ],
+ "સાબુ": [
+  "soap"
+ ],
+ "हल्दी": [
+  "turmeric"
+ ],
+ "હળદર": [
+  "turmeric"
+ ],
+ "लाल": [
+  "red"
+ ],
+ "લાલ": [
+  "red"
+ ],
+ "जंग": [
+  "rusts",
+  "rusting"
+ ],
+ "કાટ": [
+  "rusts",
+  "rusting"
+ ],
+ "कागज": [
+  "paper"
+ ],
+ "કાગળ": [
+  "paper"
+ ],
+ "जल": [
+  "burning"
+ ],
+ "બળ": [
+  "burning"
+ ],
+ "दिन": [
+  "day"
+ ],
+ "દિવસ": [
+  "day"
+ ],
+ "रात": [
+  "night"
+ ],
+ "રાત": [
+  "night"
+ ],
+ "मौसम": [
+  "seasons"
+ ],
+ "ऋतु": [
+  "seasons"
+ ],
+ "ઋતુ": [
+  "seasons"
+ ],
+ "पृथ्वी": [
+  "earth"
+ ],
+ "धरती": [
+  "earth"
+ ],
+ "પૃથ્વી": [
+  "earth"
+ ],
+ "सूर्य": [
+  "sun"
+ ],
+ "सूरज": [
+  "sun"
+ ],
+ "સૂર્ય": [
+  "sun"
+ ],
+ "સૂરજ": [
+  "sun"
+ ],
+ "चाँद": [
+  "moon"
+ ],
+ "चांद": [
+  "moon"
+ ],
+ "चंद्र": [
+  "moon"
+ ],
+ "ચંદ્ર": [
+  "moon"
+ ],
+ "ग्रहण": [
+  "eclipse"
+ ],
+ "ગ્રહણ": [
+  "eclipse"
+ ],
+ "भिन्न": [
+  "fractions"
+ ],
+ "અપૂર્ણાંક": [
+  "fractions"
+ ],
+ "प्रतिशत": [
+  "percent",
+  "percentage"
+ ],
+ "ટકા": [
+  "percent",
+  "percentage"
+ ],
+ "परिमाप": [
+  "perimeter"
+ ],
+ "પરિમિતિ": [
+  "perimeter"
+ ],
+ "क्षेत्रफल": [
+  "area"
+ ],
+ "ક્ષેત્રફળ": [
+  "area"
+ ],
+ "औसत": [
+  "average",
+  "mean"
+ ],
+ "સરેરાશ": [
+  "average",
+  "mean"
+ ]
+}
