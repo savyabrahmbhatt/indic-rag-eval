@@ -1,0 +1,388 @@
+[
+ {
+  "retriever": "BM25",
+  "language": "en",
+  "questions": 40,
+  "recall_at_1": 0.875,
+  "recall_at_1_ci": [
+   0.775,
+   0.975
+  ],
+  "gap_to_english": 0.0,
+  "gap_ci": [
+   0.0,
+   0.0
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.9166666666666666,
+  "misses_at_4": [
+   "q22"
+  ]
+ },
+ {
+  "retriever": "BM25",
+  "language": "hi",
+  "questions": 40,
+  "recall_at_1": 0.1,
+  "recall_at_1_ci": [
+   0.025,
+   0.2
+  ],
+  "gap_to_english": -0.775,
+  "gap_ci": [
+   -0.9,
+   -0.65
+  ],
+  "recall_at_4": 0.1,
+  "mrr": 0.1,
+  "misses_at_4": [
+   "q01",
+   "q02",
+   "q03",
+   "q04",
+   "q05",
+   "q06",
+   "q07",
+   "q08",
+   "q09",
+   "q10",
+   "q11",
+   "q12",
+   "q13",
+   "q14",
+   "q16",
+   "q17",
+   "q18",
+   "q19",
+   "q20",
+   "q21",
+   "q22",
+   "q23",
+   "q24",
+   "q25",
+   "q26",
+   "q27",
+   "q28",
+   "q29",
+   "q30",
+   "q31",
+   "q32",
+   "q33",
+   "q34",
+   "q35",
+   "q36",
+   "q37"
+  ]
+ },
+ {
+  "retriever": "BM25",
+  "language": "gu",
+  "questions": 40,
+  "recall_at_1": 0.1,
+  "recall_at_1_ci": [
+   0.025,
+   0.2
+  ],
+  "gap_to_english": -0.775,
+  "gap_ci": [
+   -0.9,
+   -0.65
+  ],
+  "recall_at_4": 0.1,
+  "mrr": 0.1,
+  "misses_at_4": [
+   "q01",
+   "q02",
+   "q03",
+   "q04",
+   "q05",
+   "q06",
+   "q07",
+   "q08",
+   "q09",
+   "q10",
+   "q11",
+   "q12",
+   "q13",
+   "q14",
+   "q16",
+   "q17",
+   "q18",
+   "q19",
+   "q20",
+   "q21",
+   "q22",
+   "q23",
+   "q24",
+   "q25",
+   "q26",
+   "q27",
+   "q28",
+   "q29",
+   "q30",
+   "q31",
+   "q32",
+   "q33",
+   "q34",
+   "q35",
+   "q36",
+   "q37"
+  ]
+ },
+ {
+  "retriever": "BM25",
+  "language": "mixed",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": 0.05,
+  "gap_ci": [
+   -0.05,
+   0.15
+  ],
+  "recall_at_4": 0.95,
+  "mrr": 0.9375,
+  "misses_at_4": [
+   "q22",
+   "q31"
+  ]
+ },
+ {
+  "retriever": "BM25 + glossary",
+  "language": "en",
+  "questions": 40,
+  "recall_at_1": 0.875,
+  "recall_at_1_ci": [
+   0.775,
+   0.975
+  ],
+  "gap_to_english": 0.0,
+  "gap_ci": [
+   0.0,
+   0.0
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.9166666666666666,
+  "misses_at_4": [
+   "q22"
+  ]
+ },
+ {
+  "retriever": "BM25 + glossary",
+  "language": "hi",
+  "questions": 40,
+  "recall_at_1": 0.9,
+  "recall_at_1_ci": [
+   0.8,
+   0.975
+  ],
+  "gap_to_english": 0.025,
+  "gap_ci": [
+   -0.075,
+   0.125
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.9375,
+  "misses_at_4": [
+   "q13"
+  ]
+ },
+ {
+  "retriever": "BM25 + glossary",
+  "language": "gu",
+  "questions": 40,
+  "recall_at_1": 0.85,
+  "recall_at_1_ci": [
+   0.725,
+   0.95
+  ],
+  "gap_to_english": -0.025,
+  "gap_ci": [
+   -0.15,
+   0.1
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.9083333333333333,
+  "misses_at_4": [
+   "q13"
+  ]
+ },
+ {
+  "retriever": "BM25 + glossary",
+  "language": "mixed",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": 0.05,
+  "gap_ci": [
+   -0.05,
+   0.15
+  ],
+  "recall_at_4": 0.95,
+  "mrr": 0.9375,
+  "misses_at_4": [
+   "q22",
+   "q31"
+  ]
+ },
+ {
+  "retriever": "Dense",
+  "language": "en",
+  "questions": 40,
+  "recall_at_1": 0.975,
+  "recall_at_1_ci": [
+   0.925,
+   1.0
+  ],
+  "gap_to_english": 0.0,
+  "gap_ci": [
+   0.0,
+   0.0
+  ],
+  "recall_at_4": 1.0,
+  "mrr": 0.9875,
+  "misses_at_4": []
+ },
+ {
+  "retriever": "Dense",
+  "language": "hi",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": -0.05,
+  "gap_ci": [
+   -0.125,
+   0.0
+  ],
+  "recall_at_4": 1.0,
+  "mrr": 0.9583333333333334,
+  "misses_at_4": []
+ },
+ {
+  "retriever": "Dense",
+  "language": "gu",
+  "questions": 40,
+  "recall_at_1": 0.9,
+  "recall_at_1_ci": [
+   0.8,
+   0.975
+  ],
+  "gap_to_english": -0.075,
+  "gap_ci": [
+   -0.175,
+   0.0
+  ],
+  "recall_at_4": 0.925,
+  "mrr": 0.9235,
+  "misses_at_4": [
+   "q04",
+   "q13",
+   "q26"
+  ]
+ },
+ {
+  "retriever": "Dense",
+  "language": "mixed",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": -0.05,
+  "gap_ci": [
+   -0.15,
+   0.05
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.950735294117647,
+  "misses_at_4": [
+   "q31"
+  ]
+ },
+ {
+  "retriever": "Dense + glossary (RRF)",
+  "language": "en",
+  "questions": 40,
+  "recall_at_1": 0.95,
+  "recall_at_1_ci": [
+   0.875,
+   1.0
+  ],
+  "gap_to_english": 0.0,
+  "gap_ci": [
+   0.0,
+   0.0
+  ],
+  "recall_at_4": 1.0,
+  "mrr": 0.96875,
+  "misses_at_4": []
+ },
+ {
+  "retriever": "Dense + glossary (RRF)",
+  "language": "hi",
+  "questions": 40,
+  "recall_at_1": 1.0,
+  "recall_at_1_ci": [
+   1.0,
+   1.0
+  ],
+  "gap_to_english": 0.05,
+  "gap_ci": [
+   0.0,
+   0.125
+  ],
+  "recall_at_4": 1.0,
+  "mrr": 1.0,
+  "misses_at_4": []
+ },
+ {
+  "retriever": "Dense + glossary (RRF)",
+  "language": "gu",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": -0.025,
+  "gap_ci": [
+   -0.125,
+   0.075
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.955,
+  "misses_at_4": [
+   "q13"
+  ]
+ },
+ {
+  "retriever": "Dense + glossary (RRF)",
+  "language": "mixed",
+  "questions": 40,
+  "recall_at_1": 0.925,
+  "recall_at_1_ci": [
+   0.825,
+   1.0
+  ],
+  "gap_to_english": -0.025,
+  "gap_ci": [
+   -0.075,
+   0.0
+  ],
+  "recall_at_4": 0.975,
+  "mrr": 0.944485294117647,
+  "misses_at_4": [
+   "q31"
+  ]
+ }
+]

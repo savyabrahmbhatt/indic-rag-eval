@@ -13,19 +13,22 @@ It includes the retrievers, a [Claude](https://platform.claude.com/docs) assista
 
 ## Results so far
 
-Keyword search over English lessons finds the right lesson first for 88% of English questions, and for only 10% of the same questions in Hindi or Gujarati. A 175-entry glossary closes most of that gap.
+Keyword search over English lessons finds the right lesson first for 88% of English questions, and for only 10% of the same questions in Hindi or Gujarati. A 175-entry glossary or multilingual embeddings close most of that gap.
 
 | Retriever | English | Hindi | Gujarati | Gujarati-English |
 |---|---|---|---|---|
 | BM25 | 88% | 10% | 10% | 92% |
 | BM25 + glossary | 88% | 90% | 85% | 92% |
+| Embeddings (multilingual-e5-large) | 98% | 92% | 90% | 92% |
+| Embeddings + glossary | 95% | 100% | 92% | 92% |
 
-*Recall@1 on 40 questions. With so few, the 95% intervals are wide, about ±10 points. [Full table with intervals](results/retrieval.md).*
+*Recall@1 on 40 questions. With so few, most 95% intervals span 10 to 20 points, so the last three rows are too close to rank. 100% means 40 out of 40, not a perfect system. [Full table with intervals](results/retrieval-dense.md).*
 
 What I take from it:
 
 - **English-only testing hides the failure.** The same system scores 88% or 10% depending on the language of the question.
 - **Mixed questions survive because of the English nouns.** "Paani **boil** thatu hoy tyare **temperature**..." still contains the keywords. When the key word is Gujarati in Latin letters, as in "cycle ne **kaat** laagto" (rust), retrieval finds nothing.
+- **The cheap fix is competitive here.** The glossary needs no model. The embedding model is a 2.2 GB download, but nobody has to write or maintain a word list for it.
 - **The glossary fails on words it does not have.** "Why do we slip on a wet floor?" returns nothing in Hindi or Gujarati, because "slip" is not in it.
 - **Prefix matching costs precision.** ઝડપથી ("quickly") matches ઝડપ ("speed"), so a question about a fast heartbeat finds the lesson on speed.
 
@@ -33,7 +36,7 @@ What I take from it:
 
 - **Read the glossary result as a best case.** The glossary was written from the lessons before the questions, but by the same author, so it covers these topics better than it would cover real ones.
 - **The data is small and synthetic.** The 40 lessons and 46 questions were drafted with AI help, and no native speaker has reviewed the translations yet. See the [data card](data/DATA_CARD.md).
-- **Not measured yet:** Claude's answers, and multilingual embeddings. The code for both is here and the tests cover the answer pipeline with a stand-in client. No scores are claimed until they are run.
+- **Not measured yet:** Claude's answers. The code is here, tested with a stand-in client, but no scores are claimed until it is run.
 
 ## Run it
 
@@ -42,7 +45,7 @@ git clone https://github.com/savyabrahmbhatt/indic-rag-eval && cd indic-rag-eval
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
-indic-rag retrieval      # the table above: free, offline, a few seconds
+indic-rag retrieval      # the two BM25 rows: free, offline, a few seconds
 pytest
 ```
 
@@ -55,7 +58,7 @@ indic-rag ask "બરફ પાણીની ઉપર કેમ રહે છે
 indic-rag answers --limit 5 --trials 1    # start small; it shows the request count and asks first
 ```
 
-With multilingual embeddings (downloads a 2.2 GB model):
+The full table (downloads a 2.2 GB model, free):
 
 ```bash
 pip install -e ".[dense]"
@@ -95,7 +98,7 @@ flowchart LR
 ## Next
 
 - [ ] Native-speaker review of all Hindi, Gujarati and mixed questions
-- [ ] Multilingual embeddings, alone and combined with the glossary
+- [ ] More questions, written by real teachers
 - [ ] Answer scores for Claude in all four languages
 - [ ] At least 100 human labels, to test whether the model grader can be trusted in Gujarati
 
