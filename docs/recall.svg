@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 346" role="img" aria-labelledby="t d">
+<title id="t">Keyword search fails in Hindi and Gujarati</title>
+<desc id="d">Grouped columns. Keyword search: English 88%, Hindi 10%, Gujarati 10%, Gujarati-English 92%. With a glossary: 88, 90, 85, 92. Multilingual embeddings: 98, 92, 90, 92.</desc>
+<style>text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;fill:#191919}.s{fill:#666666;font-size:14px}.e{text-anchor:end}.m{text-anchor:middle}</style>
+<rect x=".5" y=".5" width="839" height="345" rx="10" fill="#fff" stroke="#d5d9de"/>
+<text x="28" y="40" style="font-size:20px;font-weight:650">Keyword search fails in Hindi and Gujarati</text>
+<text class="s" x="28" y="64">Share of 40 questions where the right lesson came first</text>
+<rect x="28" y="82" width="14" height="14" rx="3" fill="#257de0"/><text class="s" x="52.0" y="94.0">Keyword search</text>
+<rect x="177.60000000000002" y="82" width="14" height="14" rx="3" fill="#f47230"/><text class="s" x="201.6" y="94.0">Keyword search + glossary</text>
+<rect x="408.6" y="82" width="14" height="14" rx="3" fill="#00b894"/><text class="s" x="432.6" y="94.0">Multilingual embeddings</text>
+<path d="M70 300.5H812" stroke="#e6e6e6"/><text class="s e" x="60.0" y="305.0">0%</text>
+<path d="M70 215.5H812" stroke="#e6e6e6"/><text class="s e" x="60.0" y="220.0">50%</text>
+<path d="M70 130.5H812" stroke="#e6e6e6"/><text class="s e" x="60.0" y="135.0">100%</text>
+<path d="M123.8 300v-145.6q0-4 4-4h16q4 0 4 4v145.6z" fill="#257de0"/>
+<text class="m" x="135.8" y="144.4" style="font-size:13px">88</text>
+<path d="M150.8 300v-145.6q0-4 4-4h16q4 0 4 4v145.6z" fill="#f47230"/>
+<text class="m" x="162.8" y="144.4" style="font-size:13px">88</text>
+<path d="M177.8 300v-162.6q0-4 4-4h16q4 0 4 4v162.6z" fill="#00b894"/>
+<text class="m" x="189.8" y="127.4" style="font-size:13px">98</text>
+<text class="m" x="162.8" y="324.0">English</text>
+<path d="M309.2 300v-13.0q0-4 4-4h16q4 0 4 4v13.0z" fill="#257de0"/>
+<text class="m" x="321.2" y="277.0" style="font-size:13px">10</text>
+<path d="M336.2 300v-149.0q0-4 4-4h16q4 0 4 4v149.0z" fill="#f47230"/>
+<text class="m" x="348.2" y="141.0" style="font-size:13px">90</text>
+<path d="M363.2 300v-152.4q0-4 4-4h16q4 0 4 4v152.4z" fill="#00b894"/>
+<text class="m" x="375.2" y="137.6" style="font-size:13px">92</text>
+<text class="m" x="348.2" y="324.0">Hindi</text>
+<path d="M494.8 300v-13.0q0-4 4-4h16q4 0 4 4v13.0z" fill="#257de0"/>
+<text class="m" x="506.8" y="277.0" style="font-size:13px">10</text>
+<path d="M521.8 300v-140.5q0-4 4-4h16q4 0 4 4v140.5z" fill="#f47230"/>
+<text class="m" x="533.8" y="149.5" style="font-size:13px">85</text>
+<path d="M548.8 300v-149.0q0-4 4-4h16q4 0 4 4v149.0z" fill="#00b894"/>
+<text class="m" x="560.8" y="141.0" style="font-size:13px">90</text>
+<text class="m" x="533.8" y="324.0">Gujarati</text>
+<path d="M680.2 300v-152.4q0-4 4-4h16q4 0 4 4v152.4z" fill="#257de0"/>
+<text class="m" x="692.2" y="137.6" style="font-size:13px">92</text>
+<path d="M707.2 300v-152.4q0-4 4-4h16q4 0 4 4v152.4z" fill="#f47230"/>
+<text class="m" x="719.2" y="137.6" style="font-size:13px">92</text>
+<path d="M734.2 300v-152.4q0-4 4-4h16q4 0 4 4v152.4z" fill="#00b894"/>
+<text class="m" x="746.2" y="137.6" style="font-size:13px">92</text>
+<text class="m" x="719.2" y="324.0">Gujarati-English</text>
+</svg>

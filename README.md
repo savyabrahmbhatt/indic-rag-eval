@@ -1,5 +1,11 @@
 # indic-rag-eval
 
+[![CI](https://github.com/savyabrahmbhatt/indic-rag-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/savyabrahmbhatt/indic-rag-eval/actions/workflows/ci.yml)
+![Claude API](https://img.shields.io/badge/Claude-API-b4532a?logo=claude&logoColor=white)
+![MCP server](https://img.shields.io/badge/MCP-server-0f766e?logo=modelcontextprotocol&logoColor=white)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776ab?logo=python&logoColor=white)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
+
 **Does a RAG assistant still work when a teacher asks in Hindi, Gujarati, or the mixed Gujarati-English people actually type?**
 
 Most RAG systems are tested in English only. This project asks the same question four ways and measures what breaks:
@@ -12,6 +18,8 @@ Most RAG systems are tested in English only. This project asks the same question
 It includes the retrievers, a [Claude](https://platform.claude.com/docs) assistant that cites its sources, an [MCP](https://modelcontextprotocol.io) server, and an evaluation you can rerun with one command.
 
 ## Results so far
+
+![Keyword search finds the right lesson first for 88% of English and 10% of Hindi and Gujarati questions; a glossary or multilingual embeddings raise both to 85% or more](docs/recall.svg)
 
 Keyword search over English lessons finds the right lesson first for 88% of English questions, and for only 10% of the same questions in Hindi or Gujarati. A 175-entry glossary or multilingual embeddings close most of that gap.
 
