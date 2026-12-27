@@ -1,7 +1,7 @@
 # indic-rag-eval
 
 [![CI](https://github.com/savyabrahmbhatt/indic-rag-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/savyabrahmbhatt/indic-rag-eval/actions/workflows/ci.yml)
-![Claude API](https://img.shields.io/badge/Claude-API-b4532a?logo=claude&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude-API-b4532a)
 ![MCP server](https://img.shields.io/badge/MCP-server-0f766e?logo=modelcontextprotocol&logoColor=white)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776ab?logo=python&logoColor=white)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
