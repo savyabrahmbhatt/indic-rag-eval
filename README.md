@@ -6,22 +6,22 @@
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776ab?logo=python&logoColor=white)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
 
-**Does a RAG assistant still work when a teacher asks in Hindi, Gujarati, or the mixed Gujarati-English people actually type?**
+**An evaluation suite for cross-lingual RAG: English documents, with queries in Hindi, Gujarati and code-mixed Gujarati-English.**
 
-Most RAG systems are tested in English only. This project asks the same question four ways and measures what breaks:
+RAG benchmarks that use only English queries can hide a complete retrieval failure in other languages. This project asks each question four ways and measures where the pipeline breaks:
 
 > **English:** Why does the temperature not rise while water is boiling?<br>
 > **Hindi:** पानी उबलते समय उसका तापमान क्यों नहीं बढ़ता?<br>
 > **Gujarati:** પાણી ઉકળતું હોય ત્યારે તેનું તાપમાન કેમ વધતું નથી?<br>
 > **Gujarati-English:** Paani boil thatu hoy tyare temperature kem vadhtu nathi?
 
-It includes the retrievers, a [Claude](https://platform.claude.com/docs) assistant that cites its sources, an [MCP](https://modelcontextprotocol.io) server, and an evaluation you can rerun with one command.
+It compares lexical, query-expanded, dense and fused retrieval, reported with bootstrap confidence intervals. It also includes a [Claude](https://platform.claude.com/docs) assistant that cites its sources, an [MCP](https://modelcontextprotocol.io) server and an LLM-as-judge workflow that can be checked against human labels.
 
-## Results so far
+## Retrieval results
 
 ![Keyword search finds the right lesson first for 88% of English and 10% of Hindi and Gujarati questions; a glossary or multilingual embeddings raise both to 85% or more](docs/recall.svg)
 
-Keyword search over English lessons finds the right lesson first for 88% of English questions, and for only 10% of the same questions in Hindi or Gujarati. A 175-entry glossary or multilingual embeddings close most of that gap.
+BM25 recall@1 drops from 88% on English queries to 10% on Hindi and Gujarati, because the query and the corpus share almost no tokens. A 175-entry bilingual glossary used for query expansion, or multilingual dense embeddings, closes most of the gap.
 
 | Retriever | English | Hindi | Gujarati | Gujarati-English |
 |---|---|---|---|---|
@@ -32,13 +32,13 @@ Keyword search over English lessons finds the right lesson first for 88% of Engl
 
 *Recall@1 on 40 questions. With so few, most 95% intervals span 10 to 20 points, so the last three rows are too close to rank. 100% means 40 out of 40, not a perfect system. [Full table with intervals](results/retrieval-dense.md).*
 
-What I take from it:
+### Error analysis
 
-- **English-only testing hides the failure.** The same system scores 88% or 10% depending on the language of the question.
-- **Mixed questions survive because of the English nouns.** "Paani **boil** thatu hoy tyare **temperature**..." still contains the keywords. When the key word is Gujarati in Latin letters, as in "cycle ne **kaat** laagto" (rust), retrieval finds nothing.
-- **The cheap fix is competitive here.** The glossary needs no model. The embedding model is a 2.2 GB download, but nobody has to write or maintain a word list for it.
-- **The glossary fails on words it does not have.** "Why do we slip on a wet floor?" returns nothing in Hindi or Gujarati, because "slip" is not in it.
-- **Prefix matching costs precision.** ઝડપથી ("quickly") matches ઝડપ ("speed"), so a question about a fast heartbeat finds the lesson on speed.
+- **English-only evaluation hides the failure.** The same retriever scores 88% or 10%, depending only on the query language.
+- **Code-mixed queries survive on lexical overlap.** "Paani **boil** thatu hoy tyare **temperature**..." still contains the keywords. When the key word is Gujarati in Latin letters, as in "cycle ne **kaat** laagto" (rust), retrieval finds nothing.
+- **Query expansion is competitive with dense retrieval here.** The glossary adds no model to the serving path. The embedding model is a 2.2 GB download, but nobody has to write or maintain a word list for it.
+- **Glossary coverage is a hard ceiling.** "Why do we slip on a wet floor?" returns nothing in Hindi or Gujarati, because "slip" is not in it.
+- **Prefix matching trades precision for morphology.** It handles inflected forms without a stemmer, but it over-matches: ઝડપથી ("quickly") matches ઝડપ ("speed"), so a question about a fast heartbeat finds the lesson on speed.
 
 ### Limits
 
